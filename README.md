@@ -52,21 +52,21 @@
 ```
 21/tcp   open  ftp         vsftpd 2.3.4 
 vsftpd 2.3.4 - Backdoor Command Execution (Metasploit) - (Выполнение команды бэкдора)
-[vsftpd 2.3.4 - Backdoor Command Execution](https://www.exploit-db.com/exploits/17491)
 ```
 [vsftpd 2.3.4 - Backdoor Command Execution](https://www.exploit-db.com/exploits/17491)
+
 
 ```
 53/tcp   open  domain      ISC BIND 9.4.2 
 ISC BIND 9.4.1 < 9.4.2 - Remote DNS Cache Poisoning (Metasploit) - (Удаленное отравление кэша DNS)
-https://www.exploit-db.com/exploits/6122
 ```
+[ISC BIND 9.4.1 < 9.4.2 - Remote DNS Cache Poisoning](https://www.exploit-db.com/exploits/6122)
 
 ```
 3306/tcp open  mysql       MySQL 5.0.51a-3ubuntu5 
 Oracle MySQL 5.0.75 - 'sql_parse.cc' Multiple Format String Vulnerabilities -  (Множественные уязвимости строк формата)
-https://www.exploit-db.com/exploits/33077
 ```
+[Oracle MySQL 5.0.75 - 'sql_parse.cc' Multiple Format String Vulnerabilities](https://www.exploit-db.com/exploits/33077)
 
 `При необходимости прикрепитe сюда скриншоты
 ![Название скриншота 1](ссылка на скриншот 1)`
