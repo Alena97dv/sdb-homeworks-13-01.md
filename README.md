@@ -109,7 +109,26 @@ Oracle MySQL 5.0.75 - 'sql_parse.cc' Multiple Format String Vulnerabilities -  (
 Открытый порт (53): служба DNS присылает ответ приложения (DNS Standard query response), в Nmap статус open (если служба не отвечает, порт помечается как open|filtered).
 Закрытый порт (9999): сервер возвращает служебную ошибку ICMP Destination unreachable (Port unreachable), в Nmap статус closed.
 
-![Название скриншота 2](https://github.com/Alena97dv/sdb-homeworks-13-01.md/blob/main/Снимок%20экрана%202026-12-01%20152759.png)`
+![Название скриншота 2](https://github.com/Alena97dv/sdb-homeworks-13-01.md/blob/main/Снимок%20экрана%202026-12-01%20152759.png)
+
+```
+- SYN-сканирование:
+21/tcp   open   ftp
+9999/tcp closed abyss
+
+- FIN-сканирование:
+21/tcp   open|filtered ftp
+9999/tcp closed        abyss
+
+- Xmas-сканирование:
+21/tcp   open|filtered ftp
+9999/tcp closed        abyss
+
+- UDP-сканирование: 
+53/udp   open   domain
+9999/udp closed distinct
+
+```
 
 
 ---
