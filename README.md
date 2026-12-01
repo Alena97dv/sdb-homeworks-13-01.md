@@ -69,7 +69,8 @@ Oracle MySQL 5.0.75 - 'sql_parse.cc' Multiple Format String Vulnerabilities -  (
 [Oracle MySQL 5.0.75 - 'sql_parse.cc' Multiple Format String Vulnerabilities](https://www.exploit-db.com/exploits/33077)
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 1](ссылка на скриншот 1)`
+![Название скриншота 1](https://github.com/Alena97dv/sdb-homeworks-13-01.md/blob/main/Снимок%20экрана%202026-12-01%20152041.png)`
+![Название скриншота 1](https://github.com/Alena97dv/sdb-homeworks-13-01.md/blob/main/Снимок%20экрана%202026-12-01%20152100.png)`
 
 
 ---
