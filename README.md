@@ -114,7 +114,7 @@ Oracle MySQL 5.0.75 - 'sql_parse.cc' Multiple Format String Vulnerabilities -  (
 ![Название скриншота 2](https://github.com/Alena97dv/sdb-homeworks-13-01.md/blob/main/Снимок%20экрана%202026-12-01%20152759.png)
 
 ```
-### Nmap
+Nmap
 
 - SYN-сканирование:
 21/tcp   open   ftp
