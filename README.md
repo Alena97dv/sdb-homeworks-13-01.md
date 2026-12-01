@@ -52,7 +52,7 @@
 ```
 21/tcp   open  ftp         vsftpd 2.3.4 
 vsftpd 2.3.4 - Backdoor Command Execution (Metasploit) - (Выполнение команды бэкдора)
-https://www.exploit-db.com/exploits/17491
+(https://www.exploit-db.com/exploits/17491)
 ```
 
 ```
