@@ -54,6 +54,7 @@
 vsftpd 2.3.4 - Backdoor Command Execution (Metasploit) - (Выполнение команды бэкдора)
 [vsftpd 2.3.4 - Backdoor Command Execution](https://www.exploit-db.com/exploits/17491)
 ```
+[vsftpd 2.3.4 - Backdoor Command Execution](https://www.exploit-db.com/exploits/17491)
 
 ```
 53/tcp   open  domain      ISC BIND 9.4.2 
